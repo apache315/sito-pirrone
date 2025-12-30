@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f8f0"/>
+  
+  <!-- Decorative eucalyptus leaves -->
+  <ellipse cx="60" cy="70" rx="12" ry="25" fill="#6ba87c" opacity="0.3" transform="rotate(-15 60 70)"/>
+  <ellipse cx="340" cy="230" rx="15" ry="30" fill="#6ba87c" opacity="0.3" transform="rotate(20 340 230)"/>
+  <ellipse cx="350" cy="70" rx="10" ry="22" fill="#6ba87c" opacity="0.3" transform="rotate(-25 350 70)"/>
+  
+  <!-- Rosella silhouette (colorful parrot) -->
+  <g transform="translate(200, 130)">
+    <!-- Body (plump) -->
+    <ellipse cx="0" cy="5" rx="36" ry="48" fill="#c85060" opacity="0.6"/>
+    <!-- Head -->
+    <circle cx="0" cy="-36" r="24" fill="#e86575" opacity="0.7"/>
+    <!-- Cheek patches (white patches characteristic of rosellas) -->
+    <ellipse cx="-12" cy="-34" rx="6" ry="8" fill="#f0f0f0" opacity="0.8"/>
+    <ellipse cx="12" cy="-34" rx="6" ry="8" fill="#f0f0f0" opacity="0.8"/>
+    <!-- Curved beak -->
+    <path d="M 16 -35 Q 30 -35, 28 -26 L 16 -30 Z" fill="#8b6f47"/>
+    <!-- Wing with scalloped pattern -->
+    <path d="M -26 -5 Q -48 5, -45 38 L -26 25 Z" fill="#6ba87c" opacity="0.7"/>
+    <path d="M -30 0 Q -40 10, -38 25" stroke="#4a7c59" stroke-width="2" fill="none" opacity="0.5"/>
+    <!-- Tail feathers (broad) -->
+    <path d="M -20 38 L -28 70 L -18 62 L -10 72 L -4 58 L 2 50 Z" fill="#5c9970" opacity="0.7"/>
+    <!-- Eye -->
+    <circle cx="10" cy="-38" r="4" fill="white"/>
+    <circle cx="10" cy="-38" r="2" fill="#333"/>
+    <!-- Legs -->
+    <line x1="-7" y1="48" x2="-7" y2="66" stroke="#8b6f47" stroke-width="2.5"/>
+    <line x1="7" y1="48" x2="7" y2="66" stroke="#8b6f47" stroke-width="2.5"/>
+    <!-- Zygodactyl feet -->
+    <path d="M -7 66 L -12 71 M -7 66 L -7 71 M -7 66 L -2 71 M -7 66 L -9 60" stroke="#8b6f47" stroke-width="2" fill="none"/>
+    <path d="M 7 66 L 2 71 M 7 66 L 7 71 M 7 66 L 12 71 M 7 66 L 9 60" stroke="#8b6f47" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Branch -->
+  <rect x="90" y="196" width="220" height="9" rx="4.5" fill="#8b7355"/>
+  <ellipse cx="140" cy="200.5" rx="16" ry="8" fill="#7a6345"/>
+  <ellipse cx="260" cy="200.5" rx="16" ry="8" fill="#7a6345"/>
+  
+  <!-- Text -->
+  <text x="200" y="265" font-family="'Inter', sans-serif" font-size="16" fill="#4a7c59" text-anchor="middle" font-weight="600">Foto Prossimamente</text>
+</svg>

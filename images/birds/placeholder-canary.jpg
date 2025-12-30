@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f2e8"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="350" cy="50" r="30" fill="#e8dfc5" opacity="0.5"/>
+  <circle cx="50" cy="250" r="40" fill="#e8dfc5" opacity="0.5"/>
+  
+  <!-- Bird silhouette -->
+  <g transform="translate(200, 130)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="35" ry="45" fill="#d4c5a0"/>
+    <!-- Head -->
+    <circle cx="0" cy="-35" r="22" fill="#d4c5a0"/>
+    <!-- Beak -->
+    <path d="M 15 -35 L 28 -35 L 15 -30 Z" fill="#8b6f47"/>
+    <!-- Wing -->
+    <path d="M -25 -8 Q -45 0, -40 30 L -25 20 Z" fill="#c9ba95"/>
+    <!-- Tail feathers -->
+    <path d="M -20 30 L -28 55 L -18 45 L -10 60 L -5 42 Z" fill="#c9ba95"/>
+    <!-- Eye -->
+    <circle cx="8" cy="-38" r="3" fill="white"/>
+    <circle cx="8" cy="-38" r="1.5" fill="#333"/>
+    <!-- Legs -->
+    <line x1="-5" y1="40" x2="-5" y2="60" stroke="#8b6f47" stroke-width="2"/>
+    <line x1="5" y1="40" x2="5" y2="60" stroke="#8b6f47" stroke-width="2"/>
+    <!-- Feet -->
+    <path d="M -5 60 L -10 65 M -5 60 L -5 65 M -5 60 L 0 65" stroke="#8b6f47" stroke-width="1.5" fill="none"/>
+    <path d="M 5 60 L 0 65 M 5 60 L 5 65 M 5 60 L 10 65" stroke="#8b6f47" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <!-- Branch -->
+  <rect x="100" y="190" width="200" height="8" rx="4" fill="#8b7355"/>
+  <ellipse cx="150" cy="194" rx="15" ry="8" fill="#7a6345"/>
+  <ellipse cx="250" cy="194" rx="15" ry="8" fill="#7a6345"/>
+  
+  <!-- Text -->
+  <text x="200" y="260" font-family="'Inter', sans-serif" font-size="16" fill="#8b6f47" text-anchor="middle" font-weight="600">Foto Prossimamente</text>
+</svg>

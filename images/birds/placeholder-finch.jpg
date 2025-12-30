@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f0f5f0"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="340" cy="55" r="28" fill="#dfe8df" opacity="0.6"/>
+  <circle cx="60" cy="245" r="38" fill="#dfe8df" opacity="0.6"/>
+  
+  <!-- Small finch silhouette -->
+  <g transform="translate(200, 140)">
+    <!-- Body (smaller) -->
+    <ellipse cx="0" cy="0" rx="25" ry="32" fill="#c8b8a8"/>
+    <!-- Head -->
+    <circle cx="0" cy="-28" r="16" fill="#c8b8a8"/>
+    <!-- Beak (small) -->
+    <path d="M 12 -28 L 20 -28 L 12 -25 Z" fill="#8b6f47"/>
+    <!-- Wing -->
+    <path d="M -18 -5 Q -32 0, -28 22 L -18 15 Z" fill="#b8a898"/>
+    <!-- Tail feathers (short) -->
+    <path d="M -15 25 L -20 40 L -13 35 L -8 43 L -4 32 Z" fill="#b8a898"/>
+    <!-- Eye -->
+    <circle cx="6" cy="-30" r="2.5" fill="white"/>
+    <circle cx="6" cy="-30" r="1.2" fill="#333"/>
+    <!-- Legs (thin) -->
+    <line x1="-4" y1="30" x2="-4" y2="48" stroke="#8b6f47" stroke-width="1.5"/>
+    <line x1="4" y1="30" x2="4" y2="48" stroke="#8b6f47" stroke-width="1.5"/>
+    <!-- Feet -->
+    <path d="M -4 48 L -8 52 M -4 48 L -4 52 M -4 48 L 0 52" stroke="#8b6f47" stroke-width="1.2" fill="none"/>
+    <path d="M 4 48 L 0 52 M 4 48 L 4 52 M 4 48 L 8 52" stroke="#8b6f47" stroke-width="1.2" fill="none"/>
+  </g>
+  
+  <!-- Branch -->
+  <rect x="100" y="188" width="200" height="6" rx="3" fill="#8b7355"/>
+  <ellipse cx="150" cy="191" rx="12" ry="6" fill="#7a6345"/>
+  <ellipse cx="250" cy="191" rx="12" ry="6" fill="#7a6345"/>
+  
+  <!-- Small leaves -->
+  <ellipse cx="120" cy="185" rx="8" ry="15" fill="#6ba87c" opacity="0.7" transform="rotate(-20 120 185)"/>
+  <ellipse cx="280" cy="185" rx="8" ry="15" fill="#6ba87c" opacity="0.7" transform="rotate(20 280 185)"/>
+  
+  <!-- Text -->
+  <text x="200" y="260" font-family="'Inter', sans-serif" font-size="16" fill="#8b6f47" text-anchor="middle" font-weight="600">Foto Prossimamente</text>
+</svg>

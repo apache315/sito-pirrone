@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#f5f2e8" stroke="#4a7c59" stroke-width="2"/>
+  
+  <!-- Leaf shape -->
+  <path d="M 30 50 Q 30 30, 50 30 Q 70 30, 70 50 Q 50 70, 30 50 Z" fill="#4a7c59" opacity="0.3"/>
+  
+  <!-- Bird silhouette -->
+  <g transform="translate(50, 45)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="12" ry="15" fill="#4a7c59"/>
+    <!-- Head -->
+    <circle cx="0" cy="-12" r="8" fill="#4a7c59"/>
+    <!-- Beak -->
+    <path d="M 6 -12 L 12 -12 L 6 -10 Z" fill="#8b6f47"/>
+    <!-- Wing -->
+    <path d="M -8 -2 Q -18 2, -15 12 L -8 8 Z" fill="#6ba87c"/>
+    <!-- Tail -->
+    <path d="M -8 10 L -12 18 L -6 15 L -3 20 L -2 14 Z" fill="#6ba87c"/>
+    <!-- Eye -->
+    <circle cx="2" cy="-13" r="1.5" fill="white"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="50" y="90" font-family="'Cinzel', serif" font-size="12" font-weight="bold" fill="#4a7c59" text-anchor="middle">PIRRONE</text>
+</svg>

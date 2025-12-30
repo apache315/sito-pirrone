@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f8f5"/>
+  
+  <!-- Human figure (simplified) -->
+  <g transform="translate(100, 100)">
+    <!-- Head -->
+    <circle cx="0" cy="0" r="20" fill="#e8d4c0"/>
+    <!-- Body -->
+    <rect x="-15" y="18" width="30" height="45" rx="5" fill="#6ba87c" opacity="0.7"/>
+    <!-- Arm extended -->
+    <rect x="12" y="25" width="35" height="12" rx="6" fill="#6ba87c" opacity="0.7" transform="rotate(-10 12 31)"/>
+    <!-- Hand -->
+    <circle cx="48" cy="20" r="8" fill="#e8d4c0"/>
+    
+    <!-- Other arm -->
+    <rect x="-47" y="28" width="35" height="10" rx="5" fill="#6ba87c" opacity="0.7"/>
+  </g>
+  
+  <!-- Bird perched on finger -->
+  <g transform="translate(150, 115)">
+    <!-- Small bird -->
+    <ellipse cx="0" cy="0" rx="18" ry="22" fill="#d4c5a0"/>
+    <circle cx="0" cy="-18" r="12" fill="#d4c5a0"/>
+    <!-- Looking at person -->
+    <circle cx="-4" cy="-20" r="2.5" fill="white"/>
+    <circle cx="-4" cy="-20" r="1.2" fill="#333"/>
+    <!-- Beak -->
+    <path d="M -8 -18 L -14 -18 L -8 -16 Z" fill="#8b6f47"/>
+    <!-- Wing -->
+    <path d="M 13 -3 Q 22 0, 20 15 L 13 10 Z" fill="#c9ba95"/>
+    <!-- Tail -->
+    <path d="M 12 18 L 18 30 L 13 26 L 8 32 L 5 22 Z" fill="#c9ba95"/>
+  </g>
+  
+  <!-- Flying birds in background (representing socialization) -->
+  <g opacity="0.3">
+    <!-- Bird 1 -->
+    <path d="M 250 80 Q 245 75, 240 80 M 260 80 Q 265 75, 270 80" stroke="#6ba87c" stroke-width="2" fill="none"/>
+    <!-- Bird 2 -->
+    <path d="M 300 60 Q 295 55, 290 60 M 310 60 Q 315 55, 320 60" stroke="#6ba87c" stroke-width="2" fill="none"/>
+    <!-- Bird 3 -->
+    <path d="M 330 90 Q 325 85, 320 90 M 340 90 Q 345 85, 350 90" stroke="#6ba87c" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Heart symbols (bonding) -->
+  <g opacity="0.4">
+    <path d="M 180 80 Q 180 75, 185 75 Q 190 75, 190 80 Q 190 88, 180 95 Q 170 88, 170 80 Q 170 75, 175 75 Q 180 75, 180 80" fill="#e89560"/>
+    <path d="M 320 180 Q 320 176, 324 176 Q 328 176, 328 180 Q 328 186, 320 192 Q 312 186, 312 180 Q 312 176, 316 176 Q 320 176, 320 180" fill="#e89560"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="250" font-family="'Inter', sans-serif" font-size="18" fill="#4a7c59" text-anchor="middle" font-weight="600">Addestramento & Socializzazione</text>
+  <text x="200" y="275" font-family="'Inter', sans-serif" font-size="14" fill="#8b6f47" text-anchor="middle">Costruire Fiducia e Legame</text>
+</svg>
